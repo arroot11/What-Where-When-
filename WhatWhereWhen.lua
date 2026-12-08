@@ -1149,7 +1149,7 @@ local function CreateMinimapButton()
 
 	local icon = minimapButton:CreateTexture(nil, "ARTWORK")
 	icon:SetSize(18, 18)
-	icon:SetTexture("Interface\\Icons\\INV_Misc_Note_01")
+	icon:SetTexture("Interface\\AddOns\\whatwherewhen\\whatwherewhen-icon.png")
 	icon:SetPoint("CENTER", 0, 1)
 	minimapButton.icon = icon
 

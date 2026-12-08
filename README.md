@@ -26,7 +26,7 @@ The **Filter** window searches NPC names, zones, and NPC IDs; narrows the visibl
 
 Settings can limit new records to XP-awarding mobs, mobs within a chosen level range (±1 to ±10), elites, rares, or non-gray mobs. You can also choose **Anywhere**, **Open world only**, or **Dungeons only**. Dungeons means 5-player instances; raids and PvP instances are excluded. These tracking settings only affect new kills.
 
-The history keeps Blizzard's `BasicFrameTemplateWithInset`, standard panel controls and game fonts, with a two-pane journal layout, near-black framing, warm brown cards, gold accents, and restrained red highlights inspired by the supplied Dungeon Journal screenshot. The addon is silent in chat. The minimap button uses a Blizzard border and highlight.
+The history keeps Blizzard's `BasicFrameTemplateWithInset`, standard panel controls and game fonts, with a two-pane journal layout, near-black framing, warm brown cards, gold accents, and restrained red highlights inspired by the supplied Dungeon Journal screenshot. The addon is silent in chat. The minimap button uses custom parchment-and-pin artwork with a Blizzard border and highlight.
 
 The addon listens for Forever's `PARTY_KILL` event and localized NPC experience-gain messages. It does not rely on `COMBAT_LOG_EVENT_UNFILTERED`. NPCs that give no experience and whose name is not visible to the addon may appear as `NPC #<id>` when the event still exposes their creature ID; some kills can be missed if Forever hides the event details.
 
