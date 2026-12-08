@@ -1,0 +1,8 @@
+## Interface: 16001
+## Title: What! Where? When?!
+## Notes: Silently logs and filters NPC kills with levels, time, and map coordinates.
+## Author: Arroot
+## Version: 0.7.0
+## SavedVariablesPerCharacter: WhatWhereWhenDB
+
+WhatWhereWhen.lua
